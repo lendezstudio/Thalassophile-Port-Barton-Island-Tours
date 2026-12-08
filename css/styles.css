@@ -408,6 +408,7 @@ a.trustbar__item:hover b { color: var(--gold); }
   .crew__photo { aspect-ratio: 4 / 3; }
   .grid-gal { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 44vw; }
   .gal--wide, .gal--wide3 { grid-column: span 2; }
+  .gal--flat-m { grid-row: auto; }
   .form { grid-template-columns: 1fr; }
   .hero__scroll { display: none; }
   .lightbox { padding: 60px 10px; }
