@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lendezstudio.github.io/Thalassophile-Port-Barton-Island-Tours/sitemap.xml

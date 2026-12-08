@@ -1,0 +1,10 @@
+# Dev-only: not part of the published site
+tools/
+research/
+assets/originals/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
